@@ -1,0 +1,12 @@
+
+{
+  "title": "Kütüphane Yöneticisi",
+  "login": "Giriş Yap",
+  "register": "Kayıt Ol",
+  "forgot_password": "Şifremi Unuttum",
+  "add_book": "Yeni Kitap Ekle",
+  "update_book": "Kitap Güncelle",
+  "delete_book": "Kitap Sil",
+  "search": "Ara",
+  "logout": "Çıkış Yap"
+}
